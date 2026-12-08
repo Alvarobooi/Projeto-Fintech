@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-petroleo: #0E4A5A;
+  --color-fundo: #E8F5F3;
+  --color-amarelo: #F7C948;
+  --color-coral: #F2674F;
+  --color-agua: #9FD8DF;
+  --color-cinza: #7A8F94;
+  --color-ganhos: #FBEDC0;
+  --color-gastos: #D5E0E2;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+.card {
+  @apply rounded-2xl bg-white p-5 md:p-6;
+}
+.chip {
+  @apply rounded-full border border-petroleo px-3 py-1 text-sm text-petroleo hover:bg-petroleo hover:text-white;
+}
+.chip-ativo {
+  @apply bg-petroleo text-white font-semibold;
+}
+.btn {
+  @apply rounded-xl border-2 border-petroleo px-4 py-2 text-sm font-semibold md:px-5 md:text-base;
+}
+.dot {
+  @apply inline-block h-3.5 w-3.5 shrink-0 rounded;
+}
+.icone-acao {
+  @apply rounded p-1 text-cinza hover:text-petroleo;
+}
